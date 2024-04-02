@@ -8,5 +8,4 @@ A step-by-step guide to creating a release for the registrar's staging environme
 1. The "Target" should be preset to "main." If it's not, update to "main."
 1. In the "Release title" field, input the same text you put in the tag _(but capitalize the "S" in Staging)_
 1. Click the "Generate release notes" button above the large input field
-1. Remove the @mentions from the notes that appear
 1. Click "Publish release"
