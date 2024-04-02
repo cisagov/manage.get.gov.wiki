@@ -5,15 +5,15 @@ A step-by-step instruction guide to creating a release
 ## Steps
 
 1. Navigate to [https://github.com/cisagov/getgov/tags](https://github.com/cisagov/getgov/releases)
-2. Find the desired staging release (it should normally be from one week ago). Save the release tag.
-3. In a terminal window run `git checkout releaseTag` (where releaseTag is the tag from the step above)
-4. In the same window run `git tag newTag` (note, tag must start with v, for example v0.5.0). Tags use [semantic versioning](https://semver.org/) (the next version after 0.9.0 is 0.10.0). Go to version 1.0.0 when the code is ready for use by the public.
-5. In the same window run `git push origin newTag`
-6. Navigate back to [https://github.com/cisagov/getgov/tags](https://github.com/cisagov/getgov/releases)
-7. Click on Draft a New Release
-8. Name the release the same as the tag
-9. Add the release notes
-10. Click Publish release
-11. Go to [https://github.com/cisagov/getgov/actions/workflows/migrate.yaml](https://github.com/cisagov/getgov/actions/workflows/migrate.yaml)
-12. Click "Run Workflow"
-13. Log in and check that stable is working as expected
+1. Find the desired staging release (it should normally be from one week ago). Save the release tag.
+1. In a terminal window run `git checkout releaseTag` (where releaseTag is the tag from the step above)
+1. In the same window run `git tag newTag` (note, tag must start with v, for example v0.5.0). Tags use [semantic versioning](https://semver.org/) (the next version after 0.9.0 is 0.10.0). Go to version 1.0.0 when the code is ready for use by the public.
+1. In the same window run `git push origin newTag`
+1. Navigate back to [https://github.com/cisagov/getgov/tags](https://github.com/cisagov/getgov/releases)
+1. Click on Draft a New Release
+1. Click Generate Release Notes
+1. This should generate the title, capitalize the V in the title so it's differentiated from the tag
+1. Click Publish release
+1. Go to [https://github.com/cisagov/getgov/actions/workflows/migrate.yaml](https://github.com/cisagov/getgov/actions/workflows/migrate.yaml)
+1. Click "Run Workflow"
+1. Log in and check that stable is working as expected
