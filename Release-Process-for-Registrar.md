@@ -18,4 +18,4 @@ A step-by-step instruction guide to creating a release
 
 
 ## Notes
-The deploy action will run as soon as you push the new tag, it does not wait until you make a release. The release is just so we document what is going where.
+The deploy action will run as soon as you push the new tag, it does not wait until you make a release. The release is just for documentation.
