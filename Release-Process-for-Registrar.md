@@ -14,6 +14,8 @@ A step-by-step instruction guide to creating a release
 1. Click Generate Release Notes
 1. This should generate the title, capitalize the V in the title so it's differentiated from the tag
 1. Click Publish release
-1. Go to [https://github.com/cisagov/getgov/actions/workflows/migrate.yaml](https://github.com/cisagov/getgov/actions/workflows/migrate.yaml)
-1. Click "Run Workflow"
-1. Log in and check that stable is working as expected
+1. Once the release workflow finishes log in and check that stable is working as expected
+
+
+## Notes
+The deploy action will run as soon as you push the new tag, it does not wait until you make a release. The release is just so we document what is going where.
