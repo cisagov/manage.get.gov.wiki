@@ -13,6 +13,7 @@ A step-by-step instruction guide to creating a release
 1. Click on Draft a New Release
 1. Click Generate Release Notes
 1. This should generate the title, capitalize the V in the title so it's differentiated from the tag
+1. If you made this release after the staging release you may see no changes appearing. In this case, go to the staging release that you based this release off of (which ever releaseTag you used). Then copy the release notes from that and place in the body of these release notes.
 1. Click Publish release
 1. Once the release workflow finishes log in and check that stable is working as expected
 
