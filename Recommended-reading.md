@@ -1,0 +1,24 @@
+## Legal/policy
+* [DOTGOV Act of 2020](https://uscode.house.gov/statviewer.htm?volume=134&page=2297)
+  * This is the "enrolled bill", or the version that passed Congress. It's the version of the law that's easiest to read in totality.
+  * The DOTGOV Act was part of the [Consolidated Appropriations Act, 2021](https://www.congress.gov/bill/116th-congress/house-bill/133/text/enr#:~:text=dotgov) and is codified at [6 U.S.C. 665](https://uscode.house.gov/view.xhtml?req=(title:6%20section:665%20edition:prelim)%20OR%20(granuleid:USC-prelim-title6-section665)&f=treesort&edition=prelim&num=0&jumpTo=true).
+  * (Each of these 3 links to different versions of the DOTGOV Act are essentially the same text! Sharing all of them simply for context.)
+* [M-23-10](https://www.whitehouse.gov/wp-content/uploads/2023/02/M-23-10-DOTGOV-Act-Guidance.pdf), “The Registration and Use of .gov Domains in the Federal Government”. OMB policy released to meet 6 USC 665(d)(1), it governs only federal executive branch agency requests/domains.
+
+## Operations
+* Everything on https://get.gov/, but particularly all the content on https://get.gov/domains, our recent blog posts, and the [domain data](https://github.com/cisagov/dotgov-data). (Shout out that https://get.gov/domains/executive-branch-guidance/ is related to M-23-10.)
+* The [performance work statement](https://sam.gov/opp/84b13553be9643f6bd143480a4567352/view) for our contract with Cloudflare. The first 6 sections are salient to for the product team.
+* A [Census Bureau document that describes the GMAF](https://www2.census.gov/programs-surveys/gus/datasets/2022/2022_gov_org_meth_tech_doc.pdf), or the Government Master Address File. Census conducts a quinquennial "census of governments") about the makeup of non-federal government orgs in the US and maintains the File. GMAF is not public but [a cut](https://www.census.gov/data/datasets/2022/econ/gus/public-use-files.html) of it is. 
+  * This is largely the same as the front matter of the Census's [Individual State Report](https://www.census.gov/content/dam/Census/library/publications/2024/econ/2022ISD.pdf), which summarizes the census of governments on a per-state level. This report is more than 300 pages but is really useful.
+
+## Technical standards
+
+* [EPP RFCs](https://datatracker.ietf.org/doc/html/rfc5730)
+* [DNS Terminology RFC](https://datatracker.ietf.org/doc/rfc9499/)
+
+## Other stuff
+
+* [How DNS Works](https://usdhs-my.sharepoint.com/:b:/g/personal/cameron_dixon_cisa_dhs_gov/EZrRpmieqTBGmCxy5zMZYkkBWyR575qEVVehRuCiMqeRaA?e=PabBo7) 
+* [M-22-09, the Federal Zero Trust Memo,](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf#page=19) page 19, the section titled "Discovering internet-accessible applications". See also https://search.gov/about/policy/govt-urls.html 
+* https://www.netmeister.org/blog/tlds.html - About TLDs (JSchauma's website has [lots](https:/www.netmeister.org/blog/nsauth-diversity.html) of really great things.) 
+* https://xkcd.com/2480/ - No, The Other One
