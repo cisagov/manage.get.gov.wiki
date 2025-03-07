@@ -1,9 +1,28 @@
-## Legal/policy
+## Statutory
+* [Federal Information Security Modernization Act of 2014](https://www.congress.gov/bill/113th-congress/senate-bill/2521)
+  * The law in which federal executive branch departments and agencies are provided an Information Technology (IT) budgeting framework.
+  * Departments and agencies are responsible for budgeting for the resources necessary to ensure for cost-effective information security programs.
+  * Some sections are dated due to changes in administration priorities.
+* [FedRAMP Authorization Act](https://www.congress.gov/117/bills/hr7776/[BILLS-117hr7776enr.pdf](https://www.congress.gov/117/bills/hr7776/BILLS-117hr7776enr.pdf#page=1055)#page=1055)
+  * The law that establishes the roles, responsibilities, and eligibility for departments or agencies to procure assessed and authorized commercial cloud computing products or services.
+  * Some sections are dated due to changes in administration priorities.
 * [DOTGOV Act of 2020](https://uscode.house.gov/statviewer.htm?volume=134&page=2297)
   * This is the "enrolled bill", or the version that passed Congress. It's the version of the law that's easiest to read in totality.
   * The DOTGOV Act was part of the [Consolidated Appropriations Act, 2021](https://www.congress.gov/bill/116th-congress/house-bill/133/text/enr#:~:text=dotgov) and is codified at [6 U.S.C. 665](https://uscode.house.gov/view.xhtml?req=(title:6%20section:665%20edition:prelim)%20OR%20(granuleid:USC-prelim-title6-section665)&f=treesort&edition=prelim&num=0&jumpTo=true).
   * (Each of these 3 links to different versions of the DOTGOV Act are essentially the same text! Sharing all of them simply for context.)
-* [M-23-10](https://www.whitehouse.gov/wp-content/uploads/2023/02/M-23-10-DOTGOV-Act-Guidance.pdf), “The Registration and Use of .gov Domains in the Federal Government”. OMB policy released to meet 6 USC 665(d)(1), it governs only federal executive branch agency requests/domains.
+## Regulatory
+### Circulars
+### Executive Orders
+### Memorandums
+* [M-22-09, Moving the U.S. Government Toward Zero Trust Cybersecurity Principles](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf#page=19)
+  * Page 19, the section titled "Discovering internet-accessible applications".
+  * See also https://search.gov/about/policy/govt-urls.html 
+* [M-23-10, The Registration and Use of .gov Domains in the Federal Government"](https://www.whitehouse.gov/wp-content/uploads/2023/02/M-23-10-DOTGOV-Act-Guidance.pdf)
+  * OMB policy released to meet 6 USC 665(d)(1), it governs only federal executive branch agency requests/domains.
+* [M-24-15, Modernizing the Federal Risk and Authorization Management Program (FedRAMP)](https://www.whitehouse.gov/wp-content/uploads/2024/07/M-24-15-Modernizing-the-Federal-Risk-and-Authorization-Management-Program.pdf)
+  * Describes the roles, responsibilities, and implementation of the FedRAMP Authorization Act.
+  * Established the scope for commercial Cloud Service Providers (CSP) and Cloud Services Offerings (CSO).
+  * Further describes the out-of-scope cloud services, such as social media or other solutions that are not procured and do not store federal information.
 
 ## Operations
 * Everything on https://get.gov/, but particularly all the content on https://get.gov/domains, our recent blog posts, and the [domain data](https://github.com/cisagov/dotgov-data). (Shout out that https://get.gov/domains/executive-branch-guidance/ is related to M-23-10.)
@@ -19,6 +38,5 @@
 ## Other stuff
 
 * [How DNS Works](https://usdhs-my.sharepoint.com/:b:/g/personal/cameron_dixon_cisa_dhs_gov/EZrRpmieqTBGmCxy5zMZYkkBWyR575qEVVehRuCiMqeRaA?e=PabBo7) 
-* [M-22-09, the Federal Zero Trust Memo,](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf#page=19) page 19, the section titled "Discovering internet-accessible applications". See also https://search.gov/about/policy/govt-urls.html 
 * https://www.netmeister.org/blog/tlds.html - About TLDs (JSchauma's website has [lots](https:/www.netmeister.org/blog/nsauth-diversity.html) of really great things.) 
 * https://xkcd.com/2480/ - No, The Other One
