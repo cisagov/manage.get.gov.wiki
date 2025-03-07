@@ -1,7 +1,12 @@
+# Relevant Reading
+Each of the resources below are materials that have a direct impact to the .gov Top-Level Domain (TLD) program and its information system. While this may be a lot of reading, it is important to note that most material can be "skimmed" to the sections relevant to your interests. These should be seen as knowledge resources and not necessarily as start-to-finish novels. 
+
 ## Statutory
+Publications of enacted statute or codified laws.
 * [Federal Information Security Modernization Act of 2014](https://www.congress.gov/bill/113th-congress/senate-bill/2521)
   * The law in which federal executive branch departments and agencies are provided an Information Technology (IT) budgeting framework.
   * Departments and agencies are responsible for budgeting for the resources necessary to ensure for cost-effective information security programs.
+  * This law also establishes [NIST](https://www.nist.gov/programs-projects/federal-information-security-management-act-fisma-implementation-project) for the development of standards, guidelines, frameworks, or other publications for departments or agencies to implement unique to their organizations.
   * Some sections are dated due to changes in administration priorities.
 * [FedRAMP Authorization Act](https://www.congress.gov/117/bills/hr7776/[BILLS-117hr7776enr.pdf](https://www.congress.gov/117/bills/hr7776/BILLS-117hr7776enr.pdf#page=1055)#page=1055)
   * The law that establishes the roles, responsibilities, and eligibility for departments or agencies to procure assessed and authorized commercial cloud computing products or services.
@@ -11,8 +16,17 @@
   * The DOTGOV Act was part of the [Consolidated Appropriations Act, 2021](https://www.congress.gov/bill/116th-congress/house-bill/133/text/enr#:~:text=dotgov) and is codified at [6 U.S.C. 665](https://uscode.house.gov/view.xhtml?req=(title:6%20section:665%20edition:prelim)%20OR%20(granuleid:USC-prelim-title6-section665)&f=treesort&edition=prelim&num=0&jumpTo=true).
   * (Each of these 3 links to different versions of the DOTGOV Act are essentially the same text! Sharing all of them simply for context.)
 ## Regulatory
+Requirements issued to implement, a directive by the President, or instructions and implementation guidance for specific management priorities or legislative requirements.
+
 ### Circulars
+View the complete list of Circulars [here](https://www.whitehouse.gov/omb/information-resources/circulars/).
+ * [OMB Circular A-123, Management's Responsibility for Enterprise Risk Management and Internal Control](https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2016/m-16-17.pdf)
+    * Guidance to Federal Managers on improving the accountability and effectiveness of Federal programs and operations by identifying and managing risks, establishing requirements to assess, correct, and report on the effectiveness of internal controls.
+  * [OMB Circular A-130, Managing Information as a Strategic Resource](https://whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/circulars/A130/a130revised.pdf)
+    * A-130 is the implementation of FISMA, and assigns Senior Agency Officials specific roles and responsibilities within an organization.
+    * This circular also describes, at a high level, how the government is to safeguard federal information, and how to design and implement government software applications and systems. 
 ### Executive Orders
+
 ### Memorandums
 * [M-22-09, Moving the U.S. Government Toward Zero Trust Cybersecurity Principles](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf#page=19)
   * Page 19, the section titled "Discovering internet-accessible applications".
