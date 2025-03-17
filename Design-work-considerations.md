@@ -1,4 +1,4 @@
-There are additional considerations for design work, such as for editing content or updating a Figma design. Some considerations are listed below as things to check, and can be adapted as acceptance criteria (ACs) for GitHub issue tickets. 
+There are additional considerations for design work, such as for editing content or updating a Figma design. These considerations are imporatant maintaining our systems and sources of truth, and making sure everything is consistent. For reference, they are listed below as things to check, and can be adapted as acceptance criteria (ACs) for GitHub issue tickets. 
 
 ## Checks for design updates
 * Used components from the Figma design system wherein possible
