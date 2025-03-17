@@ -2,7 +2,6 @@ There are additional considerations for design work, such as for editing content
 
 ## Checklist for design updates (new feature work or updating existing pages)
 * Created a new page with the issue number and title, like "Issue ####: DS data page redesign and accessibility fixes". 
-* Copied template pages into this page to start designs and handoff to devs.
 * Used components from the Figma design system wherein possible
 * When ready to hand off to dev, followed [Design<>Dev Handoff Guide](https://docs.google.com/document/d/1ANpobtbaP9kd924ocWB5tOqFh4YssZtTwkTtLGF2XGY/edit?usp=sharing)
 
