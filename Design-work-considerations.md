@@ -1,9 +1,16 @@
 There are additional considerations for design work, such as for editing content or updating a Figma design. These considerations are important for maintaining our systems and sources of truth, and making sure everything is consistent. For reference, they are listed below as things to check, and can be adapted as acceptance criteria (ACs) for GitHub issue tickets. 
 
-## Checks for design updates
+## Checklist for design updates (new feature work or updating existing pages)
+* Created a new page with the issue number and title, like "Issue ####: DS data page redesign and accessibility fixes". 
+* Copied template pages into this page to start designs and handoff to devs.
 * Used components from the Figma design system wherein possible
+* When ready to hand off to dev, followed [Design<>Dev Handoff Guide](https://docs.google.com/document/d/1ANpobtbaP9kd924ocWB5tOqFh4YssZtTwkTtLGF2XGY/edit?usp=sharing)
+
+## Checklist for design updates (Updating Figma templates to match production)
 * Merged draft design(s) into the official [registrar](https://www.figma.com/design/xFtGLHVrhp0lvwh0gYWnbx/.gov-registar?m=auto) or [get.gov](https://www.figma.com/design/qeWM03sfjXgHBHB23rsD6X/get.gov?m=auto&t=NevyFHpikXLWEwaL-6) Figma pages
 * (If applicable) Updated components from the [Figma design system](https://www.figma.com/design/G2HANRHy8pnlY5ENvmpKY8/.gov-Design-System?m=auto) if there's any inconsistencies with production
+* (If applicable) Updated [Design System documentation](https://docs.google.com/document/d/1hUlsvF6r-2FOs26pYD5h4kd6zhWulE2b11wAerTnn_Y/edit?usp=sharing) with any changes that affect Components, Patterns, Templates, etc.
+* Updated annotations where applicable
 
 ## Checks for content updates
 * Followed the [content guide](https://docs.google.com/document/d/1U-TRx3ecCFZ-qtrCk7EYmF_nmfKh6kd7FV95Pa4iWeM/edit?usp=sharing) instructions, including:
