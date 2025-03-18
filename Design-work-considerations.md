@@ -1,5 +1,10 @@
 There are additional considerations for design work, such as for editing content or updating a Figma design. These considerations are important for maintaining our systems and sources of truth, and making sure everything is consistent. For reference, they are listed below as things to check, and can be adapted as acceptance criteria (ACs) for GitHub issue tickets. 
 
+Jump to:
+* [Design-related considerations](#checklist-for-design-updates)
+* [Content-related considerations](#checklist-for-content-updates)
+
+<br>
 ## Checklist for design updates
 
 ### Instructions specific to new feature work or updating existing pages
