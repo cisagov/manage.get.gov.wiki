@@ -3,8 +3,8 @@ There are additional considerations for design work, such as for editing content
 Jump to:
 * [Design-related considerations](#checklist-for-design-updates)
 * [Content-related considerations](#checklist-for-content-updates)
-
 <br>
+
 ## Checklist for design updates
 
 ### Instructions specific to new feature work or updating existing pages
