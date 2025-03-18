@@ -13,6 +13,7 @@ There are additional considerations for design work, such as for editing content
 * (If applicable) Updated [Design System documentation](https://docs.google.com/document/d/1hUlsvF6r-2FOs26pYD5h4kd6zhWulE2b11wAerTnn_Y/edit?usp=sharing) with any changes that affect Components, Patterns, Templates, etc.
 * Updated annotations where applicable
 
+
 ## Checklist for content updates
 Followed the [content guide](https://docs.google.com/document/d/1U-TRx3ecCFZ-qtrCk7EYmF_nmfKh6kd7FV95Pa4iWeM/edit?usp=sharing) instructions, including:
 * Use official terms in the [word list](https://docs.google.com/document/d/1U-TRx3ecCFZ-qtrCk7EYmF_nmfKh6kd7FV95Pa4iWeM/edit?tab=t.0#heading=h.2et92p0) wherein possible, and avoiding synonyms or alternative terms
