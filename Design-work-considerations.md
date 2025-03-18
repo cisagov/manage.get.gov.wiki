@@ -1,7 +1,7 @@
 There are additional considerations for design work, such as for editing content or updating a Figma design. These considerations are important for maintaining our systems and sources of truth, and making sure everything is consistent. For reference, they are listed below as things to check, and can be adapted as acceptance criteria (ACs) for GitHub issue tickets. 
 
 ## Checklist for design updates (new feature work or updating existing pages)
-* Created a new page with the issue number and title, like "Issue ####: DS data page redesign and accessibility fixes". 
+* Created a new page with the issue number and title, like "Issue ####: DS data page redesign and accessibility fixes" in Figma 
 * Used components from the Figma design system wherein possible
 * When ready to hand off to dev, followed [Design<>Dev Handoff Guide](https://docs.google.com/document/d/1ANpobtbaP9kd924ocWB5tOqFh4YssZtTwkTtLGF2XGY/edit?usp=sharing)
 
