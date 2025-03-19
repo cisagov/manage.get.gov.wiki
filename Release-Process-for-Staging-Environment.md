@@ -9,4 +9,5 @@ A step-by-step guide to creating a release for the registrar's staging environme
 1. Click the "Generate release notes" button above the large input field
 1. In the "Release title" field, capitalize the "S" in Staging
 1. Double check with the last _staging_ release that there aren't duplicates, delete any that are found. Github did a change and now duplicates are in almost every release if you do a staging release after doing a stable release (and visa versa). 
+1. Select "Set as a pre-release"
 1. Click "Publish release"
