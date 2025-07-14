@@ -9,7 +9,7 @@
 4. [21st Century Integrated Digital Experience Act (IDEA)](https://digital.gov/resources/delivering-digital-first-public-experience/): this law requires all executive branch agencies to modernize their websites, digitize services and forms, improve customer experience, and standardize and transition to centralized shared services.
 5. [Section 508](https://www.section508.gov/develop/): Section 508 is a amendment to the existing Rehabilitation Act of 1973 that requires federal agencies to make digital services accessible and provides a set a guidelines and best practices to adhere to the amendment
 6. [US Web Design System Guidelines:](https://designsystem.digital.gov/) USWDS is a design system that federal agencies must adhere to
-7. .gov Design System Guide: The .gov Design System is based off of USWDS but with our own styles, custom components, and patterns. Note that this guide is a work in progress.
+7. [.gov Design System Guide](https://docs.google.com/document/d/1hUlsvF6r-2FOs26pYD5h4kd6zhWulE2b11wAerTnn_Y/edit?usp=sharing): The .gov Design System is based off of USWDS but with our own styles, custom components, and patterns. Note that this guide is a work in progress.
 8. [DHS Style Guide](https://www.dhs.gov/xlibrary/dhsweb/_site/color-palette.html): CISA is a part of DHS, and we do our best to adhere to DHS’s style and brand guidelines. There is also a CISA guide, though it requires access to the CISA network (and it is also geared more to publications than online products.)
 
 ## Additional relevant reading
