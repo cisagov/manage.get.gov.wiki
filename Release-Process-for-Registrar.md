@@ -8,7 +8,7 @@ A step-by-step instruction guide to creating a release
 1. Find the desired staging release (it should normally be from 2-5 days ago). Save the release tag.
 1. In a terminal window run `git checkout releaseTag` (where releaseTag is the tag from the step above)
 1. In the same window run `git tag newTag` (note, tag must start with v and that the v is lowercase, for example v0.5.0). Tags use [semantic versioning](https://semver.org/) (the next version after 0.9.0 is 0.10.0). Go to version 1.0.0 when the code is ready for use by the public.
-1. In the same window run `git push origin newTag`
+1. In the same window run `git push origin newTag`. This will trigger the stable deploy since we have a workflow that picks up on tags that start with a "v".
 1. Navigate back to [https://github.com/cisagov/getgov/releases](https://github.com/cisagov/getgov/releases)
 1. Click on Draft a New Release
 1. select the tag that you just made
