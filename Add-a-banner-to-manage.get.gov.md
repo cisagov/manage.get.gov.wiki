@@ -16,5 +16,5 @@ We sometimes need to put up a banner on the registrar to inform our users about 
 ### 3. Call the right banner in [src/registrar/templates/base.html](https://github.com/cisagov/manage.get.gov/blob/main/src/registrar/templates/base.html)
   * See the comment at https://github.com/cisagov/manage.get.gov/blob/main/src/registrar/templates/base.html#L77-L94 for name and placement.
 
-4. Make a PR
+### 4. Make a PR
   * A PR where we've added a banner can be seen at https://github.com/cisagov/manage.get.gov/pull/4248/files. 
