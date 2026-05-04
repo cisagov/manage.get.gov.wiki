@@ -18,3 +18,5 @@ We sometimes need to put up a banner on the registrar to inform our users about 
 
 ### 4. Make a PR
   * A PR where we've added a banner can be seen at https://github.com/cisagov/manage.get.gov/pull/4248/files. 
+
+Post-script: If this is a ~shutdown~ lapse of appropriations situation, you probably want to stop requests from the general request form. See https://github.com/cisagov/manage.get.gov/pull/4979 as an example. 
